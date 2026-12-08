@@ -1,8 +1,8 @@
 {
-  "version": "1.15.6",
-  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.6/Vaelis-Network-Launcher.exe",
-  "sha256": "7cf93105dd186aa537d669bfaf30980bfd425428d9fd50a78e274d9e912af2aa",
-  "size": 135294619,
-  "notes": "Launcher updates install reliably, rolled gear stays put in your pack, and the mod check no longer blocks on files it cannot move.",
+  "version": "1.15.7",
+  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.7/Vaelis-Network-Launcher.exe",
+  "sha256": "7c17108755f7a65f2b28fc34a9653075563abc2956f56719b3037eb609be221e",
+  "size": 135308202,
+  "notes": "Menus fit wide screens and can be resized in game, and Play puts the realm's plugins back in order by itself.",
   "publishedAt": "2026-12-08"
 }
