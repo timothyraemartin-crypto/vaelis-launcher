@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "updatedAt": "2026-12-08T20:40:00Z",
+  "requiredGameVersion": "1.6.1170.0",
+  "collection": {
+    "name": "Vaelis Network Collection",
+    "url": "https://www.nexusmods.com/games/skyrimspecialedition/collections/rq5wzv",
+    "locked": true,
+    "files": [],
+    "allowed": [],
+    "allowPatterns": [
+      "^cc.*\\.(esm|esl)$"
+    ],
+    "nexus": {
+      "game": "skyrimspecialedition",
+      "slug": "rq5wzv",
+      "revision": 1,
+      "follow": true,
+      "mods": []
+    }
+  },
+  "news": [
+    {
+      "title": "The gates are open",
+      "date": "2026-12-08",
+      "summary": "Press Play and the launcher readies everything for you. It keeps itself up to date.",
+      "url": ""
+    }
+  ],
+  "profiles": [
+    {
+      "id": "main",
+      "name": "Vaelis",
+      "description": "The Vaelis Network realm",
+      "serverIp": "192.168.1.127",
+      "serverPort": 7777,
+      "masterUrl": "https://gateway.skymp.net",
+      "serverMasterKey": null,
+      "offlineMode": true
+    }
+  ],
+  "client": {
+    "packageUrl": "https://github.com/jqntn/skymp/releases/download/jqntn-2026-10-05/skymp-client.zip",
+    "version": "jqntn-2026-10-05",
+    "sha256": "5f5a1687172487bd15210301807beddc3de5f4b34247f305a9666f0fd6f1b309"
+  }
+}
