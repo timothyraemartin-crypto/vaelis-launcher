@@ -1,8 +1,8 @@
 {
-  "version": "1.15.2",
-  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.2/Vaelis-Network-Launcher.exe",
-  "sha256": "70b71a39a9340217f5eafaf6e5791e9553dee5382e6cfb8faaf68356838f48f3",
-  "size": 135286470,
-  "notes": "Crafting no longer holds your character's record.",
+  "version": "1.15.3",
+  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.3/Vaelis-Network-Launcher.exe",
+  "sha256": "c9eb85986f281eba0fda4af61299112d4cc0e4eb2e5ed52e7d73b8915dee2be0",
+  "size": 135289855,
+  "notes": "Fixes a crash at the main menu on PCs where Skyrim was never started through its own launcher, and the main menu now answers keys and clicks.",
   "publishedAt": "2026-12-08"
 }
