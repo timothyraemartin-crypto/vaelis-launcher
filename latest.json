@@ -1,8 +1,8 @@
 {
-  "version": "1.15.3",
-  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.3/Vaelis-Network-Launcher.exe",
-  "sha256": "c9eb85986f281eba0fda4af61299112d4cc0e4eb2e5ed52e7d73b8915dee2be0",
-  "size": 135289855,
-  "notes": "Fixes a crash at the main menu on PCs where Skyrim was never started through its own launcher, and the main menu now answers keys and clicks.",
+  "version": "1.15.6",
+  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.6/Vaelis-Network-Launcher.exe",
+  "sha256": "7cf93105dd186aa537d669bfaf30980bfd425428d9fd50a78e274d9e912af2aa",
+  "size": 135294619,
+  "notes": "Launcher updates install reliably, rolled gear stays put in your pack, and the mod check no longer blocks on files it cannot move.",
   "publishedAt": "2026-12-08"
 }
