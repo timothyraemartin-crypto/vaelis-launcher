@@ -1,8 +1,8 @@
 {
-  "version": "1.15.7",
-  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.7/Vaelis-Network-Launcher.exe",
-  "sha256": "7c17108755f7a65f2b28fc34a9653075563abc2956f56719b3037eb609be221e",
-  "size": 135308202,
-  "notes": "Menus fit wide screens and can be resized in game, and Play puts the realm's plugins back in order by itself.",
-  "publishedAt": "2026-12-08"
+  "version": "1.15.8",
+  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.8/Vaelis-Network-Launcher.exe",
+  "sha256": "abd482b02a58fb1de0d268008afbc9e39fbb9024d72f4d93783107008f192343",
+  "size": 135306606,
+  "notes": "Launcher updates install by themselves again, and say why if one can't. Rolled gear keeps its own rows.",
+  "publishedAt": "2026-12-09"
 }
