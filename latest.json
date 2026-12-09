@@ -1,8 +1,13 @@
 {
-  "version": "1.15.8",
-  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.8/Vaelis-Network-Launcher.exe",
-  "sha256": "abd482b02a58fb1de0d268008afbc9e39fbb9024d72f4d93783107008f192343",
-  "size": 135306606,
-  "notes": "Launcher updates install by themselves again, and say why if one can't. Rolled gear keeps its own rows.",
-  "publishedAt": "2026-12-09"
+  "version": "1.15.27",
+  "url": "https://github.com/timothyraemartin-crypto/vaelis-launcher/releases/download/v1.15.27/Vaelis-Network-Launcher.exe",
+  "sha256": "566bb699fbab5a1116581793651efa61b6492e0d6976bc1f2b69e915f3dcb28a",
+  "size": 136296309,
+  "notes": "Barter with other players, a new pack menu, a key bar and guide, and a safer launcher.",
+  "publishedAt": "2026-12-09",
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "vaelis-1aecc7eda654",
+    "sig": "7PHgofeNh26QuQ1zHpfTWlNeS1wpkOurto6zMKvf0iUTr4XihP+ptgBD2j8bJqRWUIGPIZ+dppIgYcI7O5MqBQ=="
+  }
 }

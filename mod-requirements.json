@@ -32,7 +32,7 @@
       "id": "main",
       "name": "Vaelis",
       "description": "The Vaelis Network realm",
-      "serverIp": "192.168.1.127",
+      "serverIp": "",
       "serverPort": 7777,
       "masterUrl": "https://gateway.skymp.net",
       "serverMasterKey": null,
@@ -43,5 +43,10 @@
     "packageUrl": "https://github.com/jqntn/skymp/releases/download/jqntn-2026-10-05/skymp-client.zip",
     "version": "jqntn-2026-10-05",
     "sha256": "5f5a1687172487bd15210301807beddc3de5f4b34247f305a9666f0fd6f1b309"
+  },
+  "signature": {
+    "alg": "ed25519",
+    "keyId": "vaelis-1aecc7eda654",
+    "sig": "gIrqlsuUf7gbQb8260WIQRvEFRpu8WDdFI4DzkazypEzIPReDdkGF4zKhZPDhnq3HUSdT8DyxS3Tn3TL1xwIAw=="
   }
 }
